@@ -1,0 +1,25 @@
+{
+  "name": "pinillasync",
+  "version": "0.1.0",
+  "description": "Play YouTube videos in sync with a friend.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "format": "oxlint --fix --quiet; oxlint --fix --quiet; prettier --write --log-level warn . && oxlint",
+    "check-format": "oxlint && prettier --check .",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "oxlint": "^1.95.0",
+    "prettier": "^3.10.1"
+  }
+}
